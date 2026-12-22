@@ -29,6 +29,7 @@
 - **Loop** — repetir uma vez, N vezes ou infinito (vinheta de espera até o próximo GO).
 - **Transições** — corte seco, dissolver, fade pelo preto, cortina, deslizar, zoom.
 - **Imagens com tempo** — fica até o próximo GO ou X segundos (slideshow de patrocinadores).
+- **Cronômetro no telão** — contagem regressiva, contagem até um horário ("começa às 19:30") ou para cima; ao zerar, o próximo item entra sozinho. Texto, cor, imagem de fundo e ajuste de ±1 minuto ao vivo.
 - **Música de fundo** — trilha num canal separado, por baixo das imagens; sai com fade quando entra um vídeo. Botões para parar só o vídeo ou só a música.
 - **Pular e voltar** — item anterior/próximo, ±10 segundos, clique na barra para ir a qualquer ponto.
 - **Converte arquivos** que não tocam (AVI antigo, ProRes, alguns MOV/WMA) para MP4, sem abrir outro programa.
